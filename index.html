@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beto Medrano, operations advisor</title>
+<meta name="description" content="Beto Medrano is an independent operations advisor in Concord, California. He takes fixed-fee contract projects with small nonprofits and businesses: operations reviews, structure and roles reviews, and project and change planning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800;900&family=Big+Shoulders+Display:wght@700;800;900&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#14202E;--verm:#A3361F;--cream:#EDE6D8;--slate:#2C3A4B;
+--bg:light-dark(#EDE6D8,#101923);--ink:light-dark(#14202E,#EDE6D8);--soft:light-dark(#2C3A4B,#C9C2B4);
+--line:light-dark(#2C3A4B55,#EDE6D840);--card:light-dark(#F5F0E6,#18242F);--acc:light-dark(#A3361F,#E0674C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;font-style:normal}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.big,.btn,nav a,.lbl{font-family:"Big Shoulders","Big Shoulders Display","Arial Narrow",sans-serif}
+h1{font-size:clamp(52px,9vw,96px);line-height:.92;font-weight:900;text-transform:uppercase;margin:0 0 10px}
+h2{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:900;text-transform:uppercase;margin:0 0 14px}
+h3{font-size:24px;line-height:1.1;font-weight:800;margin:0 0 6px;text-transform:uppercase}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--acc)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.hero{background:var(--navy);color:#EDE6D8;padding:56px 0 64px;border:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:center}
+.role{font-size:clamp(22px,3vw,30px);font-weight:800;color:#E0674C;margin:0 0 18px;font-family:"Big Shoulders","Big Shoulders Display",sans-serif;text-transform:uppercase}
+.lead{font-size:20px;line-height:1.5}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-size:20px;font-weight:800;text-transform:uppercase;text-decoration:none;border:2px solid #E0674C;color:#EDE6D8;background:transparent;cursor:pointer}
+.btn.fill{background:var(--verm);border-color:var(--verm)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #E0674C;outline-offset:2px}
+.snap{background:#EDE6D8;color:#14202E;padding:26px 26px 20px;border-top:8px solid var(--verm)}
+.snap h3{font-size:26px;margin-bottom:12px}
+.snap dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.snap dt{font-family:"Big Shoulders","Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;color:#A3361F;font-size:17px;padding-top:2px}
+.snap dd{margin:0;font-size:16px}
+.status{display:flex;gap:10px;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid #2C3A4B40;font-weight:600}
+.dot{width:12px;height:12px;border-radius:50%;background:#3E7A4B;flex:none}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;overflow-x:auto;padding-top:12px;padding-bottom:12px}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:800;font-size:18px;text-transform:uppercase}
+nav a:hover{color:var(--acc)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px}
+.sit{list-style:none;padding:0;margin:0}
+.sit li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
+.sit li:before{content:"";position:absolute;left:0;top:23px;width:10px;height:10px;background:var(--acc)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;border-top:4px solid var(--ink)}
+.steps div{padding:18px 20px 0 0}
+.steps .n{font-family:"Big Shoulders","Big Shoulders Display",sans-serif;font-size:56px;font-weight:900;line-height:1;color:var(--acc)}
+.steps p{font-size:16px}
+.belief{background:var(--card);padding:22px 26px;margin-top:30px;font-size:19px;border-left:6px solid var(--acc)}
+.belief p{margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.card{background:var(--card);padding:22px 24px}
+.card .len{font-family:"Big Shoulders","Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;color:var(--acc);font-size:17px;margin-top:8px}
+.card p{font-size:16px;margin-bottom:0}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:22px 0 8px}
+.big{font-size:clamp(44px,6vw,64px);font-weight:900;line-height:1;color:var(--acc)}
+.figs p{font-size:15px;margin-top:6px}
+.small{font-size:14px;color:var(--soft)}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.job .when{font-family:"Big Shoulders","Big Shoulders Display",sans-serif;font-weight:800;font-size:19px;text-transform:uppercase;color:var(--soft)}
+.job ul{margin:6px 0 0;padding-left:18px;font-size:16px}
+.job li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags span{border:1px solid var(--line);padding:4px 12px;font-size:15px}
+.bounds li{margin-bottom:8px}
+.inq{background:var(--navy);color:#EDE6D8;border:0}
+.inq .grid2{align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+label{display:grid;gap:5px;font-size:15px;font-weight:600}
+label.w{grid-column:1/-1}
+input,select,textarea{font:16px/1.4 "Source Serif 4",Georgia,serif;padding:11px 12px;border:1px solid #EDE6D866;background:#0D161F;color:#EDE6D8;width:100%;min-height:46px}
+textarea{min-height:110px;resize:vertical}
+.fb{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.msg{font-size:15px;color:#E0674C;min-height:1.4em}
+.inq a{color:#E0674C}
+footer{padding:28px 0;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:860px){.hero .wrap,.grid2,.cards{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}section{padding:48px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Beto Medrano</h1>
+   <p class="role">Operations advisor for small nonprofits and businesses</p>
+   <p class="lead">When the way your organization runs stops working, I help you decide what to change. I look at how the work actually moves, find where it breaks down and why, and hand you a written plan your team can carry out.</p>
+   <div class="btns">
+    <a class="btn fill" href="#inquiry">Start an inquiry</a>
+    <a class="btn" href="#how">See how I work</a>
+   </div>
+  </div>
+  <aside class="snap" aria-label="Engagement snapshot">
+   <h3>At a glance</h3>
+   <dl>
+    <dt>Engagements</dt><dd>Fixed-fee contract projects</dd>
+    <dt>Length</dt><dd>Usually 2 to 4 weeks</dd>
+    <dt>Clients</dt><dd>Nonprofits and small businesses, about 5 to 75 people</dd>
+    <dt>Based in</dt><dd>Concord, California</dd>
+    <dt>Works</dt><dd>On site in the East Bay, remote anywhere</dd>
+    <dt>Experience</dt><dd>13 years in finance, HR, and operations leadership</dd>
+   </dl>
+   <div class="status"><span class="dot"></span>Reviewing inquiries for projects starting in January 2027</div>
+  </aside>
+ </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap">
+ <a href="#when">When to call</a><a href="#how">How I work</a><a href="#hire">What to hire me for</a><a href="#experience">Experience</a><a href="#boundaries">Boundaries</a><a href="#inquiry">Inquire</a>
+</div></nav>
+
+<section id="when"><div class="wrap grid2">
+ <div>
+  <h2>When leaders call me</h2>
+  <p>Most small organizations don't have a people problem. They have a structure problem. Nobody is sure who owns what, work changes hands without a handoff, and leaders can't see what they need to see. Structure can be fixed.</p>
+  <p>These are the moments when an outside look pays for itself.</p>
+ </div>
+ <ul class="sit">
+  <li>You grew, and the structure didn't. Two people think they own the same task, and some tasks have no owner at all.</li>
+  <li>Funding or revenue dropped, and you have to decide which programs or services to keep.</li>
+  <li>A key person left, and their work fell between the cracks.</li>
+  <li>You're about to launch a program, a location, or a new system and want it planned before money goes out.</li>
+  <li>Tools, reports, and recurring costs have piled up, and nobody has asked which ones still earn their place.</li>
+  <li>A big decision is on the table, and you want an experienced outside view before you commit.</li>
+ </ul>
+</div></section>
+
+<section id="how"><div class="wrap">
+ <h2>How I work</h2>
+ <p>Every engagement follows the same four steps. I assess and recommend. You make the calls, and your team carries them out.</p>
+ <div class="steps">
+  <div><div class="n">1</div><h3>Listen</h3><p>We start with the decision you're facing. One conversation with you to define the problem, what's at stake, and what a good outcome looks like.</p></div>
+  <div><div class="n">2</div><h3>Look</h3><p>I study how the work actually moves: the org chart, roles, handoffs, workflows, reports, tools, and recurring costs. I talk with a few of your people. I'm looking for gaps, errors, duplication, and clutter, and for the step where each one starts.</p></div>
+  <div><div class="n">3</div><h3>Recommend</h3><p>You get a written review: what I found, why it's happening, and prioritized recommendations, each with its reasoning, an owner, and a first step. Where there's a real choice, I lay out the options and tell you which one I'd pick.</p></div>
+  <div><div class="n">4</div><h3>Hand off</h3><p>We walk through it with your leadership. You leave with a 90-day sequence your own team can carry out.</p></div>
+ </div>
+ <div class="belief"><p>I give straight answers and keep what you tell me in confidence. When a decision carries pressure from inside or outside the organization, I help you hold it to the reason your organization exists.</p></div>
+</div></section>
+
+<section id="hire"><div class="wrap">
+ <h2>What you can hire me for</h2>
+ <p>Each engagement has a fixed fee, agreed in writing before work begins.</p>
+ <div class="cards">
+  <div class="card"><h3>Operations review</h3><p>A look across how your organization runs, from roles and handoffs to reports and recurring costs, with prioritized recommendations for what to fix first.</p><div class="len">Usually 2 to 3 weeks</div></div>
+  <div class="card"><h3>Structure and roles review</h3><p>The org chart, roles, decision rights, and which programs or services to keep, pause, or add, worked through with the founder or director. You leave with a proposed structure and the reasoning behind it.</p><div class="len">Usually 3 to 4 weeks</div></div>
+  <div class="card"><h3>Project and change planning</h3><p>Before a new program, tool, system move, or pilot launches: what you're testing, how you'll measure it, who owns it, and when you'll decide whether to keep going.</p><div class="len">Usually 1 to 2 weeks</div></div>
+  <div class="card"><h3>Second set of eyes</h3><p>An experienced outside read on a budget, a reorganization, or a platform change before you commit to it.</p><div class="len">Usually a few days</div></div>
+ </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+ <h2>Experience</h2>
+ <p>Thirteen years running finance, HR, and operations for a growing nonprofit with three locations and a multi-million-dollar budget, after earlier work in banking and financial planning.</p>
+ <div class="figs">
+  <div><div class="big">50%+</div><p>Rise in new-contact engagement after I set daily ownership of follow-up, the highest the organization had tracked</p></div>
+  <div><div class="big">80%</div><p>First contacts who converted through an onboarding pathway I designed, with participation up 30%</p></div>
+  <div><div class="big">43</div><p>Groups and 250+ participants in a multi-site program launch I led, an organizational record</p></div>
+  <div><div class="big">10 yrs</div><p>Of monthly closes in Xero, each year reviewed by an outside CPA</p></div>
+ </div>
+ <p class="small">Past results from my own work, shared as evidence of how I work. Your results depend on your organization and your decisions.</p>
+
+ <div class="job"><div class="when">2025 to 2026</div><div><h3>Director of Operations and Organizational Strategy</h3><ul>
+  <li>Led platform migrations for membership, giving, and payroll systems.</li>
+  <li>Built AI-assisted live dashboards and a task-tracking tool the team used in place of Asana.</li>
+  <li>Reported weekly to the governing board on operations and finances; found savings through budget reallocation and vendor and insurance renegotiation.</li>
+  <li>Developed meeting rhythms and organizational structure with senior leadership.</li></ul></div></div>
+ <div class="job"><div class="when">2023 to 2025</div><div><h3>Program and Operations Director</h3><ul>
+  <li>Designed an onboarding and engagement pathway on digital platforms.</li>
+  <li>Wrote playbooks, templates, and procedures that standardized recurring work across three locations.</li>
+  <li>Introduced Asana and Claude and trained the team to use them daily.</li></ul></div></div>
+ <div class="job"><div class="when">2013 to 2023</div><div><h3>Finance and Operations Coordinator</h3><ul>
+  <li>Managed the monthly close and financial reporting, and coordinated the annual review with an outside CPA.</li>
+  <li>Wrote the employee handbook and helped draft the bylaws.</li>
+  <li>Oversaw HR administration, payroll, onboarding, and benefits enrollment.</li>
+  <li>Managed vendor and insurance contracts; researched and implemented tools including Slack and expense management software.</li></ul></div></div>
+
+ <div class="grid2" style="margin-top:28px">
+  <div><h3>Education</h3><p>Master of Divinity, Organizational Leadership and Community Care concentration, University of Redlands, 2023</p><p>Preparing Data for Analysis with Microsoft Excel, Microsoft certificate</p></div>
+  <div><h3>Tools I know well</h3><div class="tags"><span>Xero</span><span>Gusto</span><span>Ramp</span><span>Asana</span><span>Slack</span><span>Google Workspace</span><span>Microsoft 365</span><span>Excel</span><span>Claude and AI assistants</span></div></div>
+ </div>
+</div></section>
+
+<section id="boundaries"><div class="wrap grid2">
+ <div><h2>Boundaries</h2><p>A clear line protects you and keeps the work honest, so I state it up front.</p></div>
+ <ul class="bounds">
+  <li>I assess and recommend. Your team implements. I don't supervise staff, handle funds, or hold signing authority.</li>
+  <li>Legal, tax, audit, investment, insurance, and employment-law questions belong with licensed professionals. When one comes up, I name it and help you prepare for that conversation.</li>
+  <li>Bookkeeping, reconciliation, and payroll processing stay with your bookkeeper or staff.</li>
+ </ul>
+</div></section>
+
+<section id="inquiry" class="inq"><div class="wrap grid2">
+ <div>
+  <h2>Tell me what's going on</h2>
+  <p>I take a small number of projects at a time, so I start with your situation. I read every inquiry and reply within two business days.</p>
+  <p>If it's a fit, we set up a 30-minute call, and I send a fixed-fee proposal. If it isn't, I'll tell you, and where I can, I'll point you to someone who might help.</p>
+  <p>Prefer email? Write to <a href="mailto:alberto.medrano.jr@gmail.com">alberto.medrano.jr@gmail.com</a>.</p>
+ </div>
+ <form id="f" novalidate>
+  <label>Your name<input id="nm" autocomplete="name"></label>
+  <label>Email<input id="em" type="email" autocomplete="email"></label>
+  <label>Organization<input id="org" autocomplete="organization"></label>
+  <label>Type<select id="ty"><option>Nonprofit</option><option>Small business</option><option>Other</option></select></label>
+  <label>Number of staff<input id="sz" inputmode="numeric"></label>
+  <label>When do you need help?<select id="tm"><option>In the next month</option><option>In 1 to 3 months</option><option>Just exploring</option></select></label>
+  <label class="w">What's happening?<textarea id="wh"></textarea></label>
+  <label class="w">What decision do you need to make?<textarea id="dc"></textarea></label>
+  <div class="fb"><button class="btn fill" type="submit">Email this inquiry</button><button class="btn" type="button" id="cp">Copy it</button><span class="msg" id="msg" role="status"></span></div>
+ </form>
+</div></section>
+
+<footer><div class="wrap"><span>Beto Medrano &middot; Concord, California</span><span><a href="https://www.linkedin.com/in/beto-medrano">LinkedIn</a> &middot; alberto.medrano.jr@gmail.com</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const text=()=>[['Name',$('nm').value],['Email',$('em').value],['Organization',$('org').value],['Type',$('ty').value],['Staff',$('sz').value],['Timing',$('tm').value],['What is happening',$('wh').value],['Decision to make',$('dc').value]].map(([k,v])=>k+': '+v.trim()).join('\n');
+$('f').addEventListener('submit',e=>{e.preventDefault();
+ if(!$('wh').value.trim()){$('msg').textContent='Tell me a little about what is happening first.';return}
+ location.href='mailto:alberto.medrano.jr@gmail.com?subject='+encodeURIComponent('Consulting inquiry: '+($('org').value||'new organization'))+'&body='+encodeURIComponent(text());
+ $('msg').textContent='Your email app should open with the inquiry filled in. If it does not, use Copy it and send to the address at left.'});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());$('msg').textContent='Copied. Paste it into an email to the address at left.'}catch(e){$('msg').textContent='Copy was blocked. Email the address at left directly.'}});
+}
+</script>
+</body>
+</html>
